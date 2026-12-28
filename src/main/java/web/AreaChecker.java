@@ -2,7 +2,6 @@ package web;
 
 import java.math.BigDecimal;
 
-/** The area of the variant (the "M" in MVC). Borders belong to the area. */
 public final class AreaChecker {
 
     private static final BigDecimal TWO = new BigDecimal("2");
