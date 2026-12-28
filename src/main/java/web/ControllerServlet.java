@@ -7,10 +7,7 @@ import jakarta.servlet.http.HttpServletResponse;
 
 import java.io.IOException;
 
-/**
- * The single entry point (the "C" in MVC). It only decides who handles the request:
- * with coordinates -> AreaCheckServlet, without them -> index.jsp.
- */
+
 public class ControllerServlet extends HttpServlet {
 
     @Override
