@@ -1,0 +1,21 @@
+body { font-family: system-ui, sans-serif; max-width: 760px; margin: 0 auto; padding: 16px; color: #16213a; background: #fff; }
+header { border-bottom: 3px solid #3399ff; margin-bottom: 20px; }
+h1 { font-size: 1.4rem; }
+main { display: flex; flex-wrap: wrap; gap: 24px; }
+main section { flex: 1 1 280px; }
+svg { width: 100%; max-width: 360px; height: auto; }
+#form { display: grid; gap: 12px; }
+#form label { display: grid; gap: 4px; }
+#form fieldset .box { display: inline-flex; margin-right: 14px; }
+input[type="text"] { padding: 6px; font: inherit; }
+button { padding: 8px; font: inherit; background: #1565c0; color: #fff; border: 0; cursor: pointer; }
+.area { fill: #3399ff; }
+.axis { stroke: #000; fill: none; }
+text { font-size: 12px; }
+.hit { fill: #19a34a; stroke: #fff; }
+.miss { fill: #d32f2f; stroke: #fff; }
+.error, #message { color: #b00020; }
+.verdict { font-size: 1.2rem; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+th, td { border-bottom: 1px solid #ccd; padding: 6px; text-align: left; }

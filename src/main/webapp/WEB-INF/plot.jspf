@@ -1,0 +1,12 @@
+<%-- picture of the area; R = 100 units, the centre is (150,150) --%>
+<svg id="plot" viewBox="0 0 300 300" role="img" aria-label="Область на координатной плоскости">
+    <path class="area" d="M150,150 L50,150 A100,100 0 0 1 150,50 Z"/>
+    <path class="area" d="M150,150 L150,100 L250,150 Z"/>
+    <rect class="area" x="100" y="150" width="50" height="100"/>
+    <path class="axis" d="M5,150 H295 M150,295 V5 M289,146 L295,150 L289,154 M146,11 L150,5 L154,11"/>
+    <path class="axis" d="M50,147v6 M100,147v6 M200,147v6 M250,147v6 M147,50h6 M147,100h6 M147,200h6 M147,250h6"/>
+    <text x="42" y="142">-R</text><text x="87" y="142">-R/2</text><text x="190" y="166">R/2</text><text x="246" y="166">R</text>
+    <text x="156" y="54">R</text><text x="156" y="100">R/2</text><text x="156" y="204">-R/2</text><text x="156" y="254">-R</text>
+    <text x="286" y="166">x</text><text x="136" y="14">y</text>
+    <g id="points"></g>
+</svg>
